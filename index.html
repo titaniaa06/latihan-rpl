@@ -1,34 +1,97 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <title> Latihan RPL</title>
+<head>
+    <title>Latihan RPL</title>
     <style>
-      body {
-        font-family: Arial;
-        background-color: #f4f1ec;
-        text-align: center;
-      }
-      .box {
-        background: white;
-        padding: 20px;
-        margin: 50px auto;
-        width: 60%;
-        border-radius: 10px;
-        box-shadow: 0 0 10px gray;
-      }
-      h1 {
-        color: #8b5e3c;
-      }
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #d7ccc8, #f5f5f5);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 80%;
+            margin: 50px auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h1 {
+            color: #6d4c41;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #8d6e63;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        .profile {
+            background: #efebe9;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: #fafafa;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+
+        .footer {
+            margin-top: 20px;
+            color: gray;
+            font-size: 14px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #8d6e63;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background: #6d4c41;
+        }
     </style>
-  </head>
-  <body>
-    <div class="box">
-      <h2>Pengembangan</h2>=
-      <p>==Fitur login sedang dikembangkan.</p>
-    <h1>Latihan RPL</h1>
-    <p>Nama: Titania Aulia Azahra</p>
-    <p>Kelas: 06TPLP035</p>
-      <p> Ini adalah project sederhana menggunakan GitHub.</p>
-    </div>==
-  </body>====
+</head>
+
+<body>
+    <div class="container">
+        <h1>Latihan RPL</h1>
+
+        <div class="profile">
+            <p><b>Nama:</b> Titania</p>
+            <p><b>Kelas:</b> D3</p>
+        </div>
+
+        <div class="card">
+            <h2>Deskripsi Project</h2>
+            <p>Project ini dibuat untuk praktikum Software Configuration Management menggunakan GitHub.</p>
+        </div>
+
+        <div class="card">
+            <h2>Pengembangan</h2>
+            <p>Fitur login sedang dikembangkan menggunakan branch terpisah.</p>
+        </div>
+
+        <a href="#" class="btn">Lihat Project</a>
+
+        <div class="footer">
+            © 2026 - Praktikum RPL
+        </div>
+    </div>
+</body>
 </html>
